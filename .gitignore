@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+dist/
+build/
+
+# Tools
+.pytest_cache/
+.coverage
+.htmlcov/
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
